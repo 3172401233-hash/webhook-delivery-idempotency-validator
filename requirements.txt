@@ -1,0 +1,2 @@
+# The implementation uses only the Python standard library.
+# Python >= 3.8.2 is required (developed against the 3.8 language semantics).
